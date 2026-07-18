@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: tarjetasaldos
+server: 
+  port: 8002
+eureka: 
+   client:
+     serviceUrl:
+       defaultZone: http://localhost:8761/eureka
